@@ -16,7 +16,7 @@ requests. This JWKS server is pre-configured in the UBench authentication server
 be contacted when a request for an authorization token is made.
 
 Using this system, the authentication flow will look as follows:
-![Full JWKS flow](full-jwks-flow.png)
+[![Full JWKS flow](full-jwks-flow.png)](full-jwks-flow.png)
 1. A request for an authorization token is made to the UBench authentication server. A
    specially formatted message is sent along with the client id of the application that
    wants to authenticate.
