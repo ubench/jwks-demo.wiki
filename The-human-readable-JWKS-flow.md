@@ -9,13 +9,6 @@ When someone succeeds in phishing the username and password for a specific UBenc
 At UBench, we take security very serious, so we've implemented a more secure way for authentication.
 
 ## The private/public key method
-Back to the headmasters office. During the process of becoming the head of the school, the new head puts a spell on a box. Any item that is bewitched by the same wand and the same wizard which is put inside the box, will be recognized and the box will turn green. The box is put at the reception desk of the school. 
-1. Whoever wants to enter the Headmasters office must first pass the test at the reception. The visitor must put a spell on an item. 
-2. That item is then placed in the box. 
-3. When the box turns green, the reception delivers the visitor a code on parchment. 
-4. The visitor takes the piece of parchment to the gargoyle and shows it. 
-5. The gargoyle then calls the reception and verifies whether the code is correct and who the visitor is. 
-6. The reception verifies that the code is correct and confirms that it's the schools Headmaster. 
-7. At this point, the gargoyle would step aside and let the visitor pass.
+Important here is that a private key is generated in the private environment of the machine that is going to communicate with UBench. This private key will never have to leave the server. It must not be transfered to anyone. It's private, meaning that this machine and only this machine will know it. Based on this private key, a public key can be generated. This public key can be distributed to anyone that want it. It is even safe to make it publicly available to the world. Using this public key, anyone can verify whether any content was signed by the private key, without ever knowing it.
 
-In this story, the wizard and the wand are our private key. The box is the public key. The reception verifies the bewitched item based on the public key. If it matches, they issue an access token which then can be used to access the office.
+Using this system, the authentication flow will look as follows:
