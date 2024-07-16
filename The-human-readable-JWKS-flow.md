@@ -9,9 +9,26 @@ When someone succeeds in phishing the username and password for a specific UBenc
 At UBench, we take security very serious, so we've implemented a more secure way for authentication.
 
 ## The private/public key method
-Important here is that a private key is generated in the private environment of the machine that is going to communicate with UBench. This private key will never have to leave the server. It must not be transfered to anyone. It's private, meaning that this machine and only this machine will know it. Based on this private key, a public key can be generated. This public key can be distributed to anyone that want it. It is even safe to make it publicly available to the world. Using this public key, anyone can verify whether any content was signed by the private key, without ever knowing it.
+![Private key example](private-key.png)
+A private key is a basically a file that contains some seemingly random characters. Using maths, the content
+of the file can be used to sign a message. This means that the message is altered in such a way that it can
+be verified that the message was signed by the private key.
 
-To facilitate the distribution of the public keys, you can set up a JWKS server. This server will serve all public keys that are valid for the signature of authentication
+![Public key example](public-key.png)
+This verification is done using the public key that can be generated based on the private key, again using
+maths. It looks a bit like the private key, but it's different and often contains less data. The public key
+can be distributed to anyone, and anyone can use it to verify the signature of the message signed by the
+private key.
+
+Important here is that a private key is generated in the private environment of the machine that is going 
+to communicate with UBench. This private key will never have to leave the server. It must not be transfered
+to anyone. It's private, meaning that this machine and only this machine will know it. Based on this 
+private key, a public key can be generated. This public key can be distributed to anyone that want it. It 
+is even safe to make it publicly available to the world. Using this public key, anyone can verify whether 
+any content was signed by the private key, without ever knowing it.
+
+To facilitate the distribution of the public keys, you can set up a JWKS server. This server will serve all 
+public keys that are valid for the signature of authentication
 requests. This JWKS server is pre-configured in the UBench authentication server and will
 be contacted when a request for an authorization token is made.
 
@@ -21,7 +38,8 @@ Using this system, the authentication flow will look as follows:
   <source media="(prefers-color-scheme: dark)" srcset="./full-jwks-flow.dark.png">
   <img alt="JWKS flow Dark:'Dark' Light:'Light'" src="./full-jwks-flow.light.png">
 </picture>
-<ul>Open a <a href="full-jwks-flow.light.bg.png">high-rest version of the image</a> which is also available <a href="full-jwks-flow.dark.bg.png">for dark mode</a></ul>
+<ul>Open a <a href="full-jwks-flow.light.bg.png">high-rest version of the image</a> which is also available 
+<a href="full-jwks-flow.dark.bg.png">for dark mode</a></ul>
 
 1. A request for an authorization token is made to the UBench authentication server. A
    specially formatted message is sent along with the client id of the application that
