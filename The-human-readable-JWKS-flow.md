@@ -18,10 +18,10 @@ be contacted when a request for an authorization token is made.
 Using this system, the authentication flow will look as follows:
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./full-jwks-flow.dark.svg">
-  <img alt="JWKS flow Dark:'Dark' Light:'Light'" src="./full-jwks-flow.light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./full-jwks-flow.dark.png">
+  <img alt="JWKS flow Dark:'Dark' Light:'Light'" src="./full-jwks-flow.light.png">
 </picture>
-<ul><a href="full-jwks-flow.png">Open a high-rest version of the image</a></ul>
+<ul>Open a <a href="full-jwks-flow.light.bg.png">high-rest version of the image</a> which is also available <a href="full-jwks-flow.dark.bg.png">for dark mode</a></ul>
 
 1. A request for an authorization token is made to the UBench authentication server. A
    specially formatted message is sent along with the client id of the application that
