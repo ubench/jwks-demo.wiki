@@ -9,6 +9,10 @@ When someone succeeds in phishing the username and password for a specific UBenc
 At UBench, we take security very serious, so we've implemented a more secure way for authentication.
 
 ## The private/public key method
+A private key is a basically a file that contains some seemingly random characters. Using maths, the content
+of the file can be used to sign a message. This means that the message is altered in such a way that it can
+be verified that the message was signed by the private key.
+
 <ul>
 
 *example of a private key*
@@ -17,9 +21,11 @@ At UBench, we take security very serious, so we've implemented a more secure way
 
 </ul>
 
-A private key is a basically a file that contains some seemingly random characters. Using maths, the content
-of the file can be used to sign a message. This means that the message is altered in such a way that it can
-be verified that the message was signed by the private key.
+This verification is done using the public key that can be generated based on the private key, again using
+maths. It looks a bit like the private key, but it's different and often contains less data. The public key
+can be distributed to anyone, and anyone can use it to verify the signature of the message signed by the
+private key.
+
 
 <ul>
 
@@ -28,11 +34,6 @@ be verified that the message was signed by the private key.
 ![Public key example](public-key.png)
 
 </ul>
-
-This verification is done using the public key that can be generated based on the private key, again using
-maths. It looks a bit like the private key, but it's different and often contains less data. The public key
-can be distributed to anyone, and anyone can use it to verify the signature of the message signed by the
-private key.
 
 Important here is that a private key is generated in the private environment of the machine that is going 
 to communicate with UBench. This private key will never have to leave the server. It must not be transfered
