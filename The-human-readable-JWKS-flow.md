@@ -54,8 +54,8 @@ Using this system, the authentication flow will look as follows:
   <source media="(prefers-color-scheme: dark)" srcset="./full-jwks-flow.dark.png">
   <img alt="JWKS flow Dark:'Dark' Light:'Light'" src="./full-jwks-flow.light.png">
 </picture>
-<ul>Open a <a href="full-jwks-flow.light.bg.png">high-rest version of the image</a> which is also available 
-<a href="full-jwks-flow.dark.bg.png">for dark mode</a></ul>
+<ul><i>Open a <a href="full-jwks-flow.light.bg.png">high-rest version of the image</a> which is also 
+available <a href="full-jwks-flow.dark.bg.png">for dark mode</a></i></ul>
 
 1. A request for an authorization token is made to the UBench authentication server. A
    specially formatted message is sent along with the client id of the application that
