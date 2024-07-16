@@ -1,4 +1,3 @@
-# The JWKS flow
 JWKS stands for _JSON Web Key Set_. When a server serves JWKS keys, it basically means that it'll return all possible valid public keys that the server is aware of and which can be used to verify a message. Now why is setting up a JWKS server worth the effort? Lets take some real-world examples.
 
 ## The username and password method
