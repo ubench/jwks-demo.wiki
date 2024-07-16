@@ -1,1 +1,1 @@
-Welcome to the jwks-demo wiki!
+[More information on how the JWKS system works](The-Human-readable-JWKS-flow.md)
