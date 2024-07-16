@@ -19,8 +19,7 @@ Using this system, the authentication flow will look as follows:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="full-jwks-flow.dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="full-jwks-flow.light.svg">
-  <a href="full-jwks-flow.png"><img alt="JWKS flow" src="full-jwks-flow.png"></a>
+  <a href="full-jwks-flow.png"><img alt="JWKS flow" src="full-jwks-flow.light.svg"></a>
 </picture>
 
 
