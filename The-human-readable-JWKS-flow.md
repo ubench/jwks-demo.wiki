@@ -22,9 +22,7 @@ be verified that the message was signed by the private key.
 </ul>
 
 This verification is done using the public key that can be generated based on the private key, again using
-maths. It looks a bit like the private key, but it's different and often contains less data. The public key
-can be distributed to anyone, and anyone can use it to verify the signature of the message signed by the
-private key.
+maths. It looks a bit like the private key, but it's different and often contains less data. 
 
 
 <ul>
