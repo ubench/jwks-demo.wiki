@@ -23,7 +23,7 @@ Using this system, the authentication flow will look as follows:
   <img alt="JWKS flow" src="full-jwks-flow.png">
 </picture>
 </a>
-[![Full JWKS flow](full-jwks-flow.png)](full-jwks-flow.png)
+
 1. A request for an authorization token is made to the UBench authentication server. A
    specially formatted message is sent along with the client id of the application that
    wants to authenticate.
