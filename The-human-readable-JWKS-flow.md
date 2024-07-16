@@ -10,11 +10,13 @@ At UBench, we take security very serious, so we've implemented a more secure way
 
 ## The private/public key method
 ![Private key example](private-key.png)
+
 A private key is a basically a file that contains some seemingly random characters. Using maths, the content
 of the file can be used to sign a message. This means that the message is altered in such a way that it can
 be verified that the message was signed by the private key.
 
 ![Public key example](public-key.png)
+
 This verification is done using the public key that can be generated based on the private key, again using
 maths. It looks a bit like the private key, but it's different and often contains less data. The public key
 can be distributed to anyone, and anyone can use it to verify the signature of the message signed by the
