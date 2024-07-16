@@ -11,9 +11,10 @@ At UBench, we take security very serious, so we've implemented a more secure way
 ## The private/public key method
 <ul>
 
+*example of a private key*
+
 ![Private key example](private-key.png)
 
-*example of a private key*
 </ul>
 
 A private key is a basically a file that contains some seemingly random characters. Using maths, the content
@@ -22,9 +23,9 @@ be verified that the message was signed by the private key.
 
 <ul>
 
-![Public key example](public-key.png)
-
 *example of a public key*
+
+![Public key example](public-key.png)
 
 </ul>
 
