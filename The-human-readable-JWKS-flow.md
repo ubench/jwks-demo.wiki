@@ -9,15 +9,24 @@ When someone succeeds in phishing the username and password for a specific UBenc
 At UBench, we take security very serious, so we've implemented a more secure way for authentication.
 
 ## The private/public key method
+<ul>
+
 ![Private key example](private-key.png)
+
 *example of a private key*
+</ul>
 
 A private key is a basically a file that contains some seemingly random characters. Using maths, the content
 of the file can be used to sign a message. This means that the message is altered in such a way that it can
 be verified that the message was signed by the private key.
 
+<ul>
+
 ![Public key example](public-key.png)
+
 *example of a public key*
+
+</ul>
 
 This verification is done using the public key that can be generated based on the private key, again using
 maths. It looks a bit like the private key, but it's different and often contains less data. The public key
