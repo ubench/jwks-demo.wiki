@@ -1,1 +1,1 @@
-[More information on how the JWKS system works](The-Human-readable-JWKS-flow.md)
+[More information on how the JWKS system works](The-human-readable-JWKS-flow)
