@@ -9,6 +9,9 @@ When someone succeeds in phishing the username and password for a specific UBenc
 At UBench, we take security very serious, so we've implemented a more secure way for authentication.
 
 ## The private/public key method
+The private/public key method is a way to authenticate a client without the need to transfer a password or
+any other sensitive credentials.
+
 A private key is a basically a file that contains some seemingly random characters. Using maths, the content
 of the file can be used to sign a message. This means that the message is altered in such a way that it can
 be verified that the message was signed by the private key.
